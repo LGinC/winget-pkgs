@@ -1,0 +1,13 @@
+PackageIdentifier: LGinC.EarthBackground
+PackageVersion: 2.5.7
+Installers:
+  - Architecture: x64
+    InstallerType: zip
+    NestedInstallerType: portable
+    NestedInstallerFiles:
+      - RelativeFilePath: EarthBackground.exe
+        PortableCommandAlias: earthbackground
+    InstallerUrl: https://github.com/LGinC/EarthBackground/releases/download/v2.5.7/EarthBackground-v2.5.7-win-x64.zip
+    InstallerSha256: 6e46e35a5199410b82946e02a9011cda7511e37f11fb6c204c493d013e7eb06c
+ManifestType: installer
+ManifestVersion: 1.6.0
